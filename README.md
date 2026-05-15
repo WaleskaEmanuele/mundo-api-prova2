@@ -52,6 +52,3 @@ s
 waleska
 ---
 
-## 📌 Observação
-
-Projeto desenvolvido apenas para fins educacionais.
